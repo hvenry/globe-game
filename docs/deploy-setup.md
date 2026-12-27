@@ -23,6 +23,9 @@ Without these secrets and variables, deploys fail, and without `NEXT_PUBLIC_RACE
 
 **3. GitHub (Settings, Secrets and variables, Actions)**
 
+The source for every value is 1Password: change it there first, then on GitHub or Vercel.
+`VERCEL_TOKEN` is the `globe-game-ci` item in the `Dev` vault; everything else is in the `globe-game-prod` Environment.
+
 | Kind | Name | Used by | Value |
 |---|---|---|---|
 | Secret | `VERCEL_TOKEN` | site workflows | Vercel token |
