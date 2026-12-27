@@ -29,6 +29,8 @@ The source for every value is 1Password: change it there first, then on GitHub o
 | Kind | Name | Used by | Value |
 |---|---|---|---|
 | Secret | `VERCEL_TOKEN` | site workflows | Vercel token |
+| Secret | `VERCEL_ORG_ID` | site workflows | Vercel team ID; a project-only token fails without it |
+| Secret | `VERCEL_PROJECT_ID` | site workflows | Vercel project ID; a project-only token fails without it |
 | Secret | `CLOUDFLARE_API_TOKEN` | `race-server-deploy.yml` | Cloudflare token |
 | Secret | `CLOUDFLARE_ACCOUNT_ID` | `race-server-deploy.yml` | Account ID |
 | Variable | `RACE_SERVER_URL` | Worker smoke test | Worker URL, no trailing slash |
